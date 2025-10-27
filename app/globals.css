@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --radius: 12px;
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+/* Khmer font stack when language is set to Khmer */
+:lang(km) body {
+  font-family: "Kantumruy Pro", "Noto Sans Khmer", ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+/* Gradient button */
+.btn-primary {
+  @apply bg-gradient-to-r from-primary to-blue-500 text-white font-semibold rounded-lg px-4 py-2 shadow hover:opacity-90 active:opacity-80 transition;
+}
+
+.card {
+  @apply rounded-2xl border border-gray-200 dark:border-gray-800 bg-white/80 dark:bg-gray-900/60 backdrop-blur p-4 shadow-sm;
+}
+
+.input {
+  @apply w-full rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 px-3 py-2 outline-none focus:ring-2 focus:ring-blue-400;
+}
+
+.label {
+  @apply text-sm font-medium text-gray-600 dark:text-gray-300;
+}
+
+.spinner {
+  @apply animate-spin rounded-full border-4 border-gray-300 border-t-blue-500 h-10 w-10;
+}
