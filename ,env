@@ -1,0 +1,4 @@
+# Copy to .env.local and set your key
+OPENAI_API_KEY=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
+# Optional: override model (e.g., gpt-4, gpt-4o-mini)
+OPENAI_MODEL=gpt-4o-mini
